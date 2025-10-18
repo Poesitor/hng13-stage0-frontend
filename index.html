@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile Card</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <article data-testid="test-profile-card" class="profile-card">
+      <header>
+        <h2 data-testid="test-user-name">Abdulazeem Bakare</h2>
+      </header>
+
+      <div class="profile-main">
+        <figure class="avatar-container">
+          <img
+            data-testid="test-user-avatar"
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqhu20xliGGh4gAvppMgCQGxLLySjnJqA0AQ&s"
+            alt="Profile photo of Abdulazeem Bakare"
+          />
+          <figcaption>Abdulazeem Bakare's Avatar</figcaption>
+        </figure>
+
+        <div class="profile-content">
+          <section class="bio-section">
+            <p data-testid="test-user-bio">
+              Azeem is a passionate frontend developer with over 50 years of
+              experience in building accessible web applications. He enjoys
+              creating user-friendly interfaces and exploring new technologies.
+            </p>
+          </section>
+
+          <div class="time-display">
+            <p>Current Time (ms): <span data-testid="test-user-time"></span></p>
+          </div>
+
+          <nav
+            data-testid="test-user-social-links"
+            aria-label="Social media links"
+          >
+            <ul class="social-links">
+              <li>
+                <a
+                  data-testid="test-user-social-twitter"
+                  href="https://twitter.com/poesitor"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Twitter"
+                  ><i class="fab fa-twitter"></i
+                ></a>
+              </li>
+              <li>
+                <a
+                  data-testid="test-user-social-linkedin"
+                  href="https://www.linkedin.com/in/abdulazeem-bakare-34118a31b"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="LinkedIn"
+                  ><i class="fab fa-linkedin-in"></i
+                ></a>
+              </li>
+              <li>
+                <a
+                  data-testid="test-user-social-github"
+                  href="https://github.com/Poesitor"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="GitHub"
+                  ><i class="fab fa-github"></i
+                ></a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+
+      <div class="lists-container">
+        <section class="list-section" aria-labelledby="hobbies-heading">
+          <h3 id="hobbies-heading"><i class="fas fa-heart"></i> Hobbies</h3>
+          <ul data-testid="test-user-hobbies">
+            <li>Coding</li>
+            <li>Reading sci-fi books</li>
+            <li>Hiking</li>
+          </ul>
+        </section>
+
+        <section class="list-section" aria-labelledby="dislikes-heading">
+          <h3 id="dislikes-heading">
+            <i class="fas fa-thumbs-down"></i> Dislikes
+          </h3>
+          <ul data-testid="test-user-dislikes">
+            <li>Traffic jams</li>
+            <li>Burnt coffee</li>
+            <li>Buggy code</li>
+          </ul>
+        </section>
+      </div>
+
+      <!-- Optional: Avatar upload for dynamic image -->
+      <div class="upload-section">
+        <label for="avatar-upload"
+          ><i class="fas fa-cloud-upload-alt"></i> Upload Avatar:</label
+        >
+        <input type="file" id="avatar-upload" accept="image/*" />
+      </div>
+    </article>
+
+    <script src="script.js"></script>
+  </body>
+</html>
